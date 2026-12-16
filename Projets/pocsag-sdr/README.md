@@ -8,4 +8,4 @@ RTL-SDR → Gqrx (NFM) → SoX (rééchantillonnage) → multimon-ng → message
 
 Le décodage a été validé pendant le projet. L'affichage sur LCD et l'intégration finale du boîtier n'étaient pas achevés ; ils ne sont pas présentés comme une solution prête à l'emploi.
 
-Ce dépôt contient le [poster académique](../Poster.pdf). Il ne fournit ni code d'exploitation d'un réseau tiers ni données personnelles issues de messages captés.
+Le poster et les documents de projet ne sont pas publiés. [Contactez-moi](mailto:abdelmedjidmhali@gmail.com) pour échanger sur la démarche et mon rôle dans ce projet.
