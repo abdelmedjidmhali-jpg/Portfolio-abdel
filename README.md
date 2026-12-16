@@ -1,16 +1,17 @@
-# Ali Abdelmedjid — réseaux et télécommunications
+# Ali Abdelmedjid · réseaux et télécommunications
 
-Ingénieur réseaux et télécommunications, actuellement en stage de fin d’études au NOC de Covage. J’interviens sur la supervision des réseaux IP et de transmission optique, l’analyse des alarmes et des incidents, puis le suivi des interventions jusqu’au retour en service.
+Expérience au **NOC de Covage** sur la supervision des réseaux IP et de transmission optique : qualification des alarmes, diagnostic des incidents, coordination des mainteneurs et suivi du retour en service.
 
 Je recherche un **CDI dès janvier 2027** en supervision, exploitation ou support réseau. Basé en Île-de-France, mobile dans toute la France.
 
-| Projet | Contenu |
-| --- | --- |
-| [Qualification d'alarmes NOC — démonstration](Projets/noc-triage-demo/) | Script Python, données fictives et tests pour trier les alarmes actives |
-| [Planification radio 5G](Projets/planification-radio-5g/) | Analyse de couverture et démarche d’optimisation radio |
-| [Récepteur POCSAG avec SDR](Projets/pocsag-sdr/) | Architecture d’un prototype expérimental et poster |
-| [Portfolio web](index.html) | Expérience, formation, compétences et coordonnées |
+## Ce que vous trouverez ici
 
-Les données de la démonstration NOC sont fictives. Les activités réalisées chez Covage sont décrites à un niveau général, sans journal ni configuration interne.
+- [Expérience NOC et télécoms](experience.html) : missions et démarche de résolution.
+- [Compétences techniques](competences.html) : IP, fibre, transmission optique, outils et méthodes.
+- [Projets](projets.html) : exploitation NOC, AAA/TACACS, planification 5G, SDR et démonstration Python sur données fictives.
+- [Formation](formation.html) : spécialité Électronique et Télécommunications à l'ENSIL-ENSCI, orientation réseaux.
+- [CV synthétique](cv.html) et [contact](contact.html).
 
-[Portfolio](https://abdelmedjidmhali-jpg.github.io/Portfolio-abdel/) · [LinkedIn](https://www.linkedin.com/in/abdelmedjid-7aa2131a3/) · [Contact](mailto:abdelmedjidmhali@gmail.com)
+Les documents de projet ne sont pas publiés. Je peux présenter mon rôle, les méthodes et les résultats lors d'un échange, dans le respect de la confidentialité et des contributions collectives.
+
+**[Voir le portfolio](https://abdelmedjidmhali-jpg.github.io/Portfolio-abdel/)** · [LinkedIn](https://www.linkedin.com/in/abdelmedjid-7aa2131a3/) · [Me contacter](mailto:abdelmedjidmhali@gmail.com)
