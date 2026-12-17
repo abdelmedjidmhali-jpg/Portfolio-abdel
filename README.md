@@ -2,7 +2,7 @@
 
 Expérience au **NOC de Covage** sur la supervision des réseaux IP et de transmission optique : qualification des alarmes, diagnostic des incidents, coordination des mainteneurs et suivi du retour en service.
 
-Je recherche un **CDI dès janvier 2027** en supervision, exploitation ou support réseau. Basé en Île-de-France, mobile dans toute la France.
+Je recherche un **CDI dès janvier 2027** en supervision, exploitation ou support réseau. Basé en Île-de-France, mobile en France et à l’international.
 
 ## Ce que vous trouverez ici
 
